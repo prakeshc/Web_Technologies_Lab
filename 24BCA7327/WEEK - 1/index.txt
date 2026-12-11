@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Webpage</title>
+</head>
+<body>
+
+    <!-- 1. Main Heading -->
+    <h1>My First Webpage</h1>
+
+    <!-- 2. Paragraph describing yourself (3-4 lines) -->
+    <p>
+        Hello! I am a computer science student currently exploring the fundamentals of web development. 
+        I enjoy building clean, functional applications and learning how modern websites work under the hood. 
+        In my free time, I like solving coding puzzles and experimenting with new technologies. 
+        My goal is to become a skilled full-stack developer.
+    </p>
+
+    <!-- 5. Horizontal line between sections -->
+    <hr>
+
+    <!-- 3. An image of your choice (using a reliable placeholder online image URL) -->
+    <h2>My Favourite Workspace</h2>
+    <img src="https://img.magnific.com/premium-photo/laptop-with-word-code-screen-is-table_1314467-235857.jpg?semt=ais_hybrid&w=740&q=80" alt="Laptop with code on screen" width="400">
+
+    <hr>
+
+    <!-- 4a. Ordered list of 3 favourite subjects -->
+    <h2>My Favourite Subjects</h2>
+    <ol>
+        <li>Web Technologies</li>
+        <li>Data Structures and Algorithms</li>
+        <li>Database Management Systems</li>
+    </ol>
+
+    <!-- 4b. Unordered list of 3 hobbies -->
+    <h2>My Hobbies</h2>
+    <ul>
+        <li>Coding and Building Projects</li>
+        <li>Reading Tech Blogs</li>
+        <li>Playing Chess</li>
+    </ul>
+
+    <hr>
+
+    <!-- 6. Hyperlink opening Google in a new tab -->
+    <p>
+        Want to search the web? 
+        <a href="https://google.com" target="_blank" rel="noopener noreferrer">Visit Google</a>
+    </p>
+
+</body>
+</html>

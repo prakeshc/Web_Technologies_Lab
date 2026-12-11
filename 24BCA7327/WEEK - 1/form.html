@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Form</title>
+</head>
+<body>
+
+    <h1>Student Registration Portal</h1>
+
+    <!-- Form element wrapping all inputs -->
+    <form action="#" method="post">
+        
+        <!-- Fieldset and Legend used to group form content -->
+        <fieldset>
+            <legend><strong>Student Information Form</strong></legend>
+            <br>
+
+            <!-- 2a. Name (text box) -->
+            <label for="studentName">Name:</label><br>
+            <input type="text" id="studentName" name="studentName" placeholder="Enter your full name" required>
+            <br><br>
+
+            <!-- 2b. Email (email input) -->
+            <label for="studentEmail">Email:</label><br>
+            <input type="email" id="studentEmail" name="studentEmail" placeholder="example@vitapstudent.ac.in" required>
+            <br><br>
+
+            <!-- 2c. Age (number input) -->
+            <label for="studentAge">Age:</label><br>
+            <input type="number" id="studentAge" name="studentAge" min="15" max="100" placeholder="Enter your age" required>
+            <br><br>
+
+            <!-- 2d. Gender (radio buttons: Male, Female, Other) -->
+            <label>Gender:</label><br>
+            <input type="radio" id="male" name="gender" value="Male" required>
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+
+            <input type="radio" id="other" name="gender" value="Other">
+            <label for="other">Other</label>
+            <br><br>
+
+            <!-- 2e. Favourite Subject (dropdown with 3 options) -->
+            <label for="favSubject">Favourite Subject:</label><br>
+            <select id="favSubject" name="favSubject" required>
+                <option value="" disabled selected>-- Select a Subject --</option>
+                <option value="web_tech">Web Technologies</option>
+                <option value="dsa">Data Structures & Algorithms</option>
+                <option value="dbms">Database Management Systems</option>
+            </select>
+            <br><br>
+
+            <!-- 3. Submit and Reset buttons -->
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+
+        </fieldset>
+    </form>
+
+</body>
+</html>
